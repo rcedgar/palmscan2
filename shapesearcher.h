@@ -179,6 +179,7 @@ public:
 	  const vector<string> &ShapeSeqs) const;
 
 	char GetGate() const;
+	void GetCatTriad(string &Triad) const;
 	void GetFoundMotifsStr(string &Str) const;
 
 	void TestABC1(const PDBChain &Chain, const vector<string> &MotifSeqs,

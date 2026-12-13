@@ -439,6 +439,29 @@ char ShapeSearcher::GetGate() const
 	return Gate;
 	}
 
+// Residues at the catalytic offsets of motifs A (Asp), B (Gly) and
+//   C (first Asp of GDD), '.' if motif not found. SearchABC() requires
+//   these residues when placing A, B and C, so for a hit this is always
+//   "DGD"; it is reported to make the check visible in the output.
+void ShapeSearcher::GetCatTriad(string &Triad) const
+	{
+	Triad = "...";
+	if (m_Query == 0)
+		return;
+	const string &Seq = m_Query->m_Seq;
+	const uint QL = SIZE(Seq);
+	const uint Poss[3] = { m_PosA, m_PosB, m_PosC };
+	const uint Offs[3] = { g_OffAd, g_OffBg, g_OffCd };
+	for (uint i = 0; i < 3; ++i)
+		{
+		if (Poss[i] == UINT_MAX)
+			continue;
+		uint Pos = Poss[i] + Offs[i];
+		if (Pos < QL)
+			Triad[i] = Seq[Pos];
+		}
+	}
+
 void ShapeSearcher::GetPosABC(uint &PosA, uint &PosB, uint &PosC) const
 	{
 	PosA = UINT_MAX;
@@ -807,6 +830,7 @@ void ShapeSearcher::ToTsv(FILE *f) const
 		fprintf(f, "\tPP_score");
 		fprintf(f, "\tMotifs");
 		fprintf(f, "\tGate");
+		fprintf(f, "\tCat_triad");
 		for (uint i = 0; i < m_ShapeCount; ++i)
 			{
 			const char *ShapeName = GetShapeName(i);
@@ -821,6 +845,8 @@ void ShapeSearcher::ToTsv(FILE *f) const
 	GetFoundMotifsStr(FoundMotifsStr);
 
 	char Gate = GetGate();
+	string CatTriad;
+	GetCatTriad(CatTriad);
 	fprintf(f, "%s", m_Query->m_Label.c_str());
 	fprintf(f, "\t%s", m_Class.c_str());
 	//fprintf(f, "\t%.3f", m_LEFPPM);
@@ -828,6 +854,7 @@ void ShapeSearcher::ToTsv(FILE *f) const
 	fprintf(f, "\t%.3g", m_ABCScore);
 	fprintf(f, "\t%s", FoundMotifsStr.c_str());
 	fprintf(f, "\t%c", Gate);
+	fprintf(f, "\t%s", CatTriad.c_str());
 	for (uint i = 0; i < m_ShapeCount; ++i)
 		{
 		double Score = m_ShapeScores[i];
