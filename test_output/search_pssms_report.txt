@@ -1,0 +1,273 @@
+
+>1hhs_A
+   A:321-332(26.6)      B:393-406(27.9)      C:450-457(16.4)
+   VATDVSDHDTFW    <84> SGQGATDLMGTLLM  <71> SKSDDAML  [137]
+   ++||||||||||         ||||+|||||||||       |||||||+
+   eagDVSdhDTsF         SGhafTSLMGKllk       NkGDDamv
+Score 70.9, Mindivirales (PH21 +20.2)
+
+>1khv_A
+   A:239-250(21.0)      B:300-313(25.8)      C:343-350(14.9)
+   LCLDYSKWDSTM    <73> SGMPFTSVINSICH  <57> TYGDDGVY  [112]
+   +|.||||||+||         ||+|+||+||||||       ||||| |+
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 61.7, Picornavirales (Duplorna +3.5)
+
+>1n1h_A
+   A:581-592(22.9)       B:681-694(27.2)      C:730-737(17.1)
+   INIDISACDASI    <112> SGSTATSTEHTANN  <63> CQGDDGLM  [157]
+   ||||||||||||          ||||||||||||||       ||||||||
+   laiDySqyDaSq          SGEnsTltaNSahN       yvGDDtlf
+Score 67.2, Reovirales (PH16 +7.8)
+
+>1ra6_A
+   A:230-241(19.0)      B:288-301(27.4)      C:325-332(15.4)
+   FAFDYTGYDASL    <70> SGCSGTSIFNSMIN  <51> AYGDDVIA  [103]
+   ||+||..||+||         |||++|||||||+|       +||||||.
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 61.9, Picornavirales (Duplorna +5.7)
+
+>2ckw_A
+   A:239-250(19.6)      B:300-313(23.2)      C:344-351(14.5)
+   YCLDYSKWDSTQ    <73> SGMPFTSVVNSINH  <58> TYGDDCMY  [113]
+   ||.||||||+|+         ||+|+||++||| |       |||||+ +
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 57.3, Picornavirales (Duplorna +3.5)
+
+>2pgg_A
+   A:382-393(33.4)      B:453-466(30.5)      C:500-507(13.0)
+   WYSIDLEKGEAN    <83> GSGNAATFINNHLL  <61> IERSIDDI  [126]
+   ||||||||||||         |||||+||+|||||       |||+|+|+
+   WYSIDLEKGEAN         GSGNAWTFLINHlL       IEReikdL
+Score 76.9, Birna (PH20 +9.2)
+
+>2r70_A
+   A:370-381(33.4)      B:441-454(30.5)      C:488-495(13.0)
+   WYSIDLEKGEAN    <83> GSGNAATFINNHLL  <61> IERSIDDI  [126]
+   ||||||||||||         |||||+||+|||||       |||+|+|+
+   WYSIDLEKGEAN         GSGNAWTFLINHlL       IEReikdL
+Score 76.9, Birna (PH20 +9.2)
+
+>2r7o_A
+   A:502-513(24.9)      B:576-589(26.5)      C:613-620(14.3)
+   LYTDVSQWDSSQ    <86> SGEKQTKAANSIAN  <51> VDGDDNYA  [119]
+   ||||||||||||         |||||||.|||+||       |||||||.
+   laiDySqyDaSq         SGEnsTltaNSahN       yvGDDtlf
+Score 65.7, Reovirales (Pisu +20.4)
+
+>2xhw_A
+   A:214-225(25.6)      B:279-292(30.2)      C:312-319(15.5)
+   FSYDTRCFDSTV    <77> SGVLTTSCGNTLTC  <47> VNGDDLVV  [106]
+   ||||||||||||         |||||||.|||+||       | ||||||
+   fadDTacfDsti         SGvvtTSagNTiTc       VcGDDlVV
+Score 71.2, Amarillovirales (Kitrino +17.6)
+
+>3h5y_A
+   A:235-246(17.8)      B:296-309(21.6)      C:336-343(13.2)
+   YDADYSRWDSTQ    <73> SGVPCTSQWNSIAH  <54> FYGDDEIV  [109]
+   || |||.||+|+         || ||||..|||.|       .|||| |+
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 52.6, Picornavirales (Duplorna +3.0)
+
+>3jb7_A
+   A:540-551(24.1)       B:635-648(29.1)      C:673-680(12.7)
+   SSIDVAGMDASV    <107> SGRADTSTHHTVLL  <52> ILGDDIME  [141]
+   |||||+||||||          ||||||||||||||       +.|||||.
+   sSiDIsGMDASi          SGradTSahHTvlL       vqGDDifl
+Score 65.9, PH16 (PH5 +41.0)
+
+>3mmp_G
+   A:260-271(27.4)      B:312-325(37.0)      C:345-352(19.1)
+   ATVDLSAASDSI    <64> MGNGYTFELESLIF  <47> VYGDDIIL  [93]
+   ||||||||||||         ||||||||||||||       |||||||+
+   ATIDLSSASDTI         MGNGFTFELESLIF       VYGDDIIv
+Score 83.6, Levivirales (Negarna +22.3)
+
+>3vws_A
+   A:239-250(25.4)      B:309-322(25.0)      C:369-376(17.7)
+   YADDTAGWDTRI    <82> SGQVGTYGLNTFTN  <74> ISGDDCVV  [138]
+   ||||||||||||         |||| || |||+||       ||||||||
+   fadDTacfDsti         SGvvtTSagNTiTc       VcGDDlVV
+Score 68.1, Amarillovirales (PH19 +0.0)
+
+>4gzk_A
+   A:337-348(26.0)      B:411-424(31.3)      C:457-464(17.1)
+   FFGDVSSYDHSF    <86> SGHAFTSLFAKVWK  <60> NNGDDEIV  [128]
+   ||||||||||||         ||||||||||||||       ||||||||
+   eagDVSdhDTsF         SGhafTSLMGKllk       NkGDDamv
+Score 74.4, Mindivirales (PH21 +8.9)
+
+>4k6m_A
+   A:526-537(25.4)      B:597-610(29.7)      C:658-665(17.7)
+   YADDTAGWDTRI    <83> SGQVVTYALNTFTN  <75> ISGDDCVV  [140]
+   ||||||||||||         |||||||||||+||       ||||||||
+   fadDTacfDsti         SGvvtTSagNTiTc       VcGDDlVV
+Score 72.8, Amarillovirales (PH19 +1.5)
+
+>4nru_A
+   A:237-248(15.5)      B:298-311(24.2)      C:338-345(12.4)
+   MDADYTRWDSTQ    <73> SGCPCTTQLNSLAH  <54> FYGDDEVV  [109]
+   .| ||..||+|+         |||||||.+|||.|       .|||| |+
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 52.1, Picornavirales (Duplorna +0.7)
+
+>4nyz_A
+   A:232-243(18.7)      B:293-306(22.4)      C:330-337(12.9)
+   YDVDYSNFDSTH    <73> SGCAATSMLNTIMN  <51> SYGDDLLV  [106]
+   +| ||||||||.         |||. ||++|||||        ||||.|+
+   iagDySkFDssl         SGsplTsidNSivN       vyGDDnii
+Score 54.0, Duplorna (Picornavirales +1.6)
+
+>4wrt_B
+   A:302-313(28.6)       B:410-423(26.9)      C:441-448(15.6)
+   VTGDNTKWNECL    <120> MGMFNMLSTVLGVA  <45> QSSDDFAL  [147]
+    |||||||||||          ||||||+||+||         ||||||..
+   aTeDATKWNECL          MGMlNAaSTTLGaa       RSSDDSMt
+Score 71.1, Articulavirales (PH13 +6.6)
+
+>4xhi_A
+   C:339-346(17.7)      A:357-368(27.8)      B:429-442(29.5)
+   CYGDDTDI        <26> ICPDFKQMDGSV    <84> TGVVGTTLFDTVKS  [104]
+   ||||||||             ||||||||||||         ||||||||||||||
+   cYGDDali             vcPDfsQMDgSv         SGvpGTTlFDTvkS
+Score 75.1 permuted, PH27 (PH2 +45.6)
+
+>5amq_A
+   A:1016-1027(24.8)       B:1104-1117(27.3)      C:1143-1150(17.6)
+   INADMSKWSAQD      <100> QGNFNYTSSYVHSC    <53> VHSDDNQT  [135]
+   ||||||||||||            |||+||||||+| +         ||||||||
+   iSaDasKWspgd            QGILHyTSSllHaa         vhSDDsat
+Score 69.6, Bunyavirales (Lena +12.3)
+
+>5ccv_A
+   A:485-496(25.4)      B:555-568(25.0)      C:615-622(17.7)
+   YADDTAGWDTRI    <82> SGQVGTYGLNTFTN  <74> ISGDDCVV  [138]
+   ||||||||||||         |||| || |||+||       ||||||||
+   fadDTacfDsti         SGvvtTSagNTiTc       VcGDDlVV
+Score 68.1, Amarillovirales (PH19 +0.0)
+
+>5i61_B
+   A:258-269(27.3)      B:322-335(27.7)      C:356-363(16.0)
+   VCTDFSKFDQHF    <76> SGSGGTNADETLVH  <48> CLGDDGVL  [106]
+   ||||||||||||         ||||||||||||||       ||||||||
+   vctDfSkFDqhf         SGSggTnldeTlvn       clGDDgil
+Score 71.0, Durnavirales (PH11 +9.9)
+
+>5jxs_A
+   A:237-248(14.6)      B:298-311(23.9)      C:335-342(12.8)
+   WDVDYSAFDANH    <73> SGCSATSIINTILN  <51> SYGDDIVV  [106]
+   .| |||.||+ .         |||+ ||||||| |        |||| |+
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 51.3, Picornavirales (Duplorna +3.6)
+
+>6f5p_B
+   A:282-293(25.9)       B:388-401(27.2)      C:421-428(15.3)
+   ITGDNSKWNECQ    <118> MGMFNMLSTVLGVS  <47> QSSDDFVL  [147]
+   .||||.|||||+          ||||||+||+||         ||||||..
+   aTeDATKWNECL          MGMlNAaSTTLGaa       RSSDDSMt
+Score 68.4, Articulavirales (PH13 +7.0)
+
+>6kld_A
+   A:1046-1057(18.7)       B:1136-1149(23.2)      C:1170-1177(13.9)
+   CSYDHSKWGPTM      <102> QGILHNTSDLYGLI    <48> TSSDDQIT  [132]
+   .| ||||||| |            |||||+|||||+           +||||+.|
+   iSaDasKWspgd            QGILHyTSSllHaa         vhSDDsat
+Score 55.8, Bunyavirales (Lena +5.9)
+
+>6l42_A
+   A:912-923(22.0)       B:1002-1015(31.2)      C:1045-1052(12.7)
+   SSNDAKKWNQGH    <102> QGILHFTSSLLHSC    <57> EGSDDSAI  [141]
+   +|+||+||||+|          ||||||||||+|||         ++||||+.
+   dSaDatkWsQgf          QGILHYTSSlyHaa         vSSDDsst
+Score 65.8, PH4 (Bunyavirales +5.3)
+
+>6nur_A
+   A:499-510(28.2)      B:566-579(31.7)      C:641-648(14.7)
+   MGWDYPKCDRAM    <79> SGDATTAYANSVFN  <89> ILSDDAVV  [150]
+   ||||||||||+|         ||||||||||||||       |||||.||
+   lgwDypKCDRsm         SGDatTAyaNSvfN       ilSDDGvv
+Score 74.6, PH17 (Nidovirales +0.1)
+
+>6po2_A
+   A:547-558(23.1)       B:677-690(30.5)      C:716-723(16.8)
+   IAIDYSEYDTHL    <142> SGENSTLIANSMHN  <53> YVGDDTLF  [177]
+   |||||||||||.          ||||||||||||||       ||||||||
+   laiDySqyDaSq          SGEnsTltaNSahN       yvGDDtlf
+Score 70.4, Reovirales (Pisu +18.5)
+
+>6pzk_A
+   A:598-609(12.5)      B:679-692(20.3)      C:709-716(11.3)
+   IITDLSKFNQAF    <93> EGWCQKLWTIEAIS  <44> INGDNQSI  [119]
+   + |||||+|. +         ||.|||+|||             |||| |
+   nhiDyeKWNnnq         EGLRQKGWTiitaa       aQGDNQVI
+Score 44.2, Mononegavirales (PH3 +1.6)
+
+>6qwt_A
+   A:230-241(19.3)      B:294-307(15.9)      C:330-337(15.0)
+   WALDYSNFDSTI    <76> PSCVGTSILNSMVN  <50> CYGDDVLY  [108]
+   .|.||||||+|            | +|||+|||||       +|||||++
+   vAGDYSkFDgsm         SGhPlTvIiNSivN       tYGDDnim
+Score 50.3, Picornavirales (Duplorna +2.6)
+
+>6qxe_B
+   A:271-282(24.3)       B:378-391(27.2)      C:411-418(15.6)
+   ITGDNTKWNENQ    <119> MGMFNMLSTVLGVS  <47> QSSDDFAL  [148]
+   .||||||||| +          ||||||+||+||         ||||||..
+   aTeDATKWNECL          MGMlNAaSTTLGaa       RSSDDSMt
+Score 67.1, Articulavirales (PH13 +8.2)
+
+>6u1x_A
+   A:568-579(29.0)      B:647-660(27.3)      C:677-684(20.2)
+   NHIDYEKWNNHQ    <91> EGLRQKGWTILNLL  <44> AQGDNQVI  [117]
+   ||||||||||||         ||||||||||+|         ||||||||
+   nhiDyeKWNnnq         EGLRQKGWTiitaa       aQGDNQVI
+Score 76.5, Mononegavirales (PH3 +11.1)
+
+>6ueb_A
+   A:587-598(26.9)      B:668-681(24.5)      C:698-705(19.0)
+   FHLDYEKWNNHQ    <93> EGLRQKGWSLVSLL  <44> AQGDNQVL  [119]
+   .|+|||||||||         |||||||||.+|         |||||||+
+   nhiDyeKWNnnq         EGLRQKGWTiitaa       aQGDNQVI
+Score 70.4, Mononegavirales (PH3 +7.4)
+
+>6v86_A
+   A:563-574(19.0)      B:632-645(23.8)      C:662-669(18.1)
+   LTTDLKKYCLQW    <81> EGLCQKAWTMISIA  <44> VQGDNQAI  [107]
+   +||||.||||+|         |||||| |||||         ||||||.|
+   nhiDyeKWNnnq         EGLRQKGWTiitaa       aQGDNQVI
+Score 60.9, Mononegavirales (PH3 +9.2)
+
+>7eei_A
+   A:774-785(20.9)       B:872-885(31.5)      C:916-923(14.7)
+   TSDDARKWNQGH    <110> QGILHYTSSLLHTI  <58> QGSDDSSM  [150]
+   .|||| ||||+|          ||||||||||+|++       |+||||||
+   dSaDatkWsQgf          QGILHYTSSlyHaa       vSSDDsst
+Score 67.1, PH4 (Bunyavirales +0.1)
+
+>7ekj_A
+   A:226-237(18.9)      B:286-299(25.0)      C:326-333(13.7)
+   VSFDTKAWDTQV    <72> SGQPDTSAGNSMLN  <54> VCGDDGFL  [108]
+   .|.||..|||+|         |||+.|||||+| |       ||||| . 
+   fadDTacfDsti         SGvvtTSagNTiTc       VcGDDlVV
+Score 57.7, Amarillovirales (Kitrino +8.4)
+
+>7f0s_A
+   A:197-208(22.6)      B:259-272(19.3)      C:292-299(13.7)
+   LETDIASFDKSQ    <74> SGMFLTLFVNTLLN  <47> FIGDDNIV  [103]
+   ||+||..|||||         |||+ |.| ||| |       |.|||||.
+   lEiDfSKFDKSQ         TGdatTylGNTivn       fsGDDSLI
+Score 55.6, Martellivirales (Kitrino +12.5)
+
+>7oe3_L
+   A:879-890(23.5)       B:982-995(21.5)      C:1016-1023(12.1)
+   YSMDHSKWGPMM    <115> QGILHNTSDFYALI  <48> TSSDDQIS  [145]
+   +|||||||||+|          |||||+|||+|          +||||+. 
+   iSaDasKWspgd          QGILHyTSSllHaa       vhSDDsat
+Score 57.1, Bunyavirales (PH4 +6.7)
+
+>7vb4_A
+   A:221-232(22.6)      B:283-296(18.9)      C:316-323(15.3)
+   LETDIASFDKSQ    <74> SGMFLTLFVNTVLN  <47> FIGDDNII  [103]
+   ||+||..|||||         |||+ |.| ||+ |       |.||||||
+   lEiDfSKFDKSQ         TGdatTylGNTivn       fsGDDSLI
+Score 56.8, Martellivirales (Kitrino +14.7)

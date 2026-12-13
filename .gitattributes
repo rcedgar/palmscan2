@@ -1,0 +1,12 @@
+# Line endings are fixed here so they do not depend on each user's
+# core.autocrlf. See doc/git_hash_howto.md.
+*            text=auto
+*.cpp        text eol=lf
+*.h          text eol=lf
+*.inc        text eol=lf
+*.py         text eol=lf
+*.bash       text eol=lf
+Makefile     text eol=lf
+*.sln        text eol=crlf
+*.vcxproj    text eol=crlf
+*.vcxproj.filters text eol=crlf

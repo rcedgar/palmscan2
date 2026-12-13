@@ -1,2 +1,0 @@
-Label	Class	Palm_score	PP_score	Motifs	Gate	F1_pos	F1_seq	F1_score	F2_pos	F2_seq	F2_score	H_pos	H_seq	H_score	J_pos	J_seq	J_score	A_pos	A_seq	A_score	B_pos	B_seq	B_score	C_pos	C_seq	C_score	D_pos	D_seq	D_score	E_pos	E_seq	E_score
-putative_ambivirus_esmfold_A	RdRp+	0.903	0.959	F1F2HJABCDE	T	94	YSVFHFSSQL	0.925	110	RYRTFCPTD	0.904	128	LSASFKPME	0.889	141	YGDYRSFWD	0.886	154	RLSAHDWTNFTAGI	0.953	232	LGLGGGWQISSILHAASLRC	0.928	257	EMVRGDDAVVDLGG	0.909	277	ETASSMLGPDI	0.891	300	GWLKKVYR	0.929

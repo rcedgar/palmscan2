@@ -1,1 +1,0 @@
-static const char *build_info = "08/24/24 09:10:09:0832d94";

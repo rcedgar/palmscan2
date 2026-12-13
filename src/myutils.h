@@ -111,6 +111,7 @@ static inline const char *YesOrNo(bool x)	{ return x ? "Yes" : "No"; }
 static inline const char *plurals(unsigned n) { return n == 1 ? "" : "s"; }
 
 const char *GetPlatform();
+extern const char *GIT_VERSION;
 unsigned GetElapsedSecs();
 void mysleep(unsigned ms);
 void mylistdir(const string &DirName, vector<string> &FileNames);

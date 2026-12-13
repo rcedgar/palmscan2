@@ -3,7 +3,12 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
+tmp/
+
 # RCE added
+build-linux/
+bin/
+gitver.h
 o/
 obj/
 [Ll]inux/
@@ -12,7 +17,6 @@ CYGWIN*/
 *.o
 make.stderr
 make.stdout
-gitver.txt
 
 # User-specific files
 *.rsuser
@@ -372,3 +376,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Test structures are PDB files, *.pdb above is for Visual Studio debug info
+!test_data/**/*.pdb
